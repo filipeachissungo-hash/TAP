@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mapa</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/bootstrap.css">
+    <link rel="shortcut icon" href="img/tap.png" type="image/x-icon">
+    <link rel="stylesheet" href="css/bootstrap-icons.css">
+    <link rel="stylesheet" href="css/bootstrap-icons.min.css">
+</head>
+<body>
+    <!-- Cabecalho -->
+    <div class="bg-div">
+        <!-- TAP logo -->
+        <div class="d-flex justify-content-center align-items-center">
+            <a href="index.html">
+                <img src="img/TAP_Air_Portugal-Logo.wine.svg" class="tap-logo" width="200px" alt="imagem">
+            </a>
+        </div>
+        <!-- Barra de navegacao -->
+        <nav class="bg-nav mx-5 rounded-top border-start border-top border-end mb-1">
+            <ul class="mt-1 d-flex justify-content-center align-items-center list-unstyled mb-0">
+
+                <li class="me-4 d-flex align-items-center">
+                    <a class="text-decoration-none text-dark a-link py-2 px-1 rounded-top rounded-end" href="">
+                        <img src="img/airplane.png" width="24px" class="me-2">
+                        Planear viagem
+                    </a>
+                </li>
+
+                <li class="me-4 d-flex align-items-center">
+                    <a class="text-decoration-none text-dark a-link py-2 px-1 rounded-top rounded-end" href="">
+                        <img src="img/ticket.png" width="24px" class="me-2">
+                        Pacotes
+                    </a>
+                </li>
+
+                <li class="me-4 d-flex align-items-center">
+                    
+                    <a class="text-decoration-none text-dark a-link py-2 px-1 rounded-top rounded-end" href="">
+                        <img src="img/destination.png" width="24px" class="me-2">
+                        Voos
+                    </a>
+                </li>
+
+                <li class="me-4 d-flex align-items-center">
+                    <a class="text-decoration-none text-dark a-link py-2 px-1 rounded-top rounded-end" href="">
+                        <img src="img/car.png" width="24px" class="me-2">
+                        Alugar um carro
+                    </a>
+                </li>
+
+                <li class="me-4 d-flex align-items-center">
+                    <a class="text-decoration-none text-dark a-link py-2 px-1 rounded-top rounded-end" href="">
+                        <img src="img/ticket-flight.png" width="24px" class="me-2">
+                        Bilhetes e Tours
+                    </a>
+                </li>
+
+                <li class="d-flex align-items-center">
+                    <a class="text-decoration-none text-dark a-link py-2 px-1 rounded-top rounded-end" href="mapas.html">
+                        <img src="img/maps-and-flags.png" width="24px" class="me-2">
+                        Mapas
+                    </a>
+                </li>
+
+            </ul>
+        </nav>
+    </div>
+    <!-- Carousel de Imagens -->
+    <div id="carouselExampleSlidesOnly" class="carousel slide" data-bs-ride="carousel">
+        <div class="carousel-inner">
+
+            <div class="carousel-item active">
+                <img src="img/ocean_horizon_sunset_135214_5896x3931.jpg" class="carousel-img" alt="imagem">
+                <div class="carousel-caption">
+                    <h2 class="fw-bold">Descubra destinos incríveis!!!</h2>
+                    <button class="btn-more px-4 py-2">Saiba Mais
+                        <img src="img/next.png" width="24px" class="ms-2" alt="imagem">
+                    </button>
+                </div>
+            </div>
+
+            <div class="carousel-item">
+                <img src="img/beach_sea_sand_1341994_5376x3072.jpg" class="carousel-img" alt="imagem">
+                <div class="carousel-caption">
+                    <h2 class="fw-bold">Planeie a sua próxima viagem!</h2>
+                    <button class="btn-more px-4 py-2">Saiba Mais
+                        <img src="img/next.png" width="24px" class="ms-2" alt="imagem">
+                    </button>
+                </div>
+            </div>
+
+            <div class="carousel-item">
+                <img src="img/palm_trees_sand_beach_285955_7730x5156.jpg" class="carousel-img" alt="imagem">
+                <div class="carousel-caption">
+                    <h2 class="fw-bold">Viaje com conforto!!!</h2>
+                    <button class="btn-more px-4 py-2">Saiba Mais
+                        <img src="img/next.png" width="24px" class="ms-2" alt="imagem">
+                    </button>
+                </div>
+            </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleSlidesOnly" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Previous</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleSlidesOnly" data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Next</span>
+        </button>
+    </div>
+    <div class="container">
+        <div class="row">
+            <div class="col-md-2"></div>
+            <div class="col-md-8">
+                <h3 class="text-muted text-center my-3">Nos Encontre Aqui!!!</h3>
+                <div class="map-i d-flex justify-content-center align-items-center">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3587.074053336714!2d32.
+                    571500576011616!3d-25.96561157722433!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1
+                    ee69b035a268413%3A0x34922ef331af922e!2sAv.%20Karl%20Marx%2C%20Maputo!5e0!3m2!1spt-PT!2smz!4
+                    v1771780880411!5m2!1spt-PT!2smz" class="rounded" width="800" height="450" style="border:0;" allowfullscreen="" 
+                    loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+                    </iframe>
+                </div>
+            </div>
+            <div class="col-md-2"></div>
+        </div>
+    </div>
+    
+    <!-- rodape -->
+    <div class="footer-bg pt-3 mt-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4 d-flex flex-column justify-content-center align-items-center">
+                    <div class="footer-logo">
+                        <img src="img/tap.png" class="tap-logo-1" width="200" alt="imagem">
+                    </div>
+                    <div class="social-icons mt-2">
+                        
+                        <a href="#" class="text-decoration-none">
+                            <i class="bi bi-facebook me-2" style="font-size: 1.5em; color: #000000;"></i>
+                        </a>
+                        <a href="#" class="text-decoration-none">
+                            <i class="bi bi-twitter me-2" style="font-size: 1.5em; color: #000000;"></i>
+                        </a>
+                        <a href="#" class="text-decoration-none">
+                            <i class="bi bi-instagram me-2" style="font-size: 1.5em; color: #000000;"></i>
+                        </a>
+                        <a href="#" class="text-decoration-none">
+                            <i class="bi bi-linkedin me-2" style="font-size: 1.5em; color: #000000;"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="col-md-4 d-flex justify-content-center align-items-center gap-4">
+                    <img src="img/f1.png" width="50" class="f-icon" alt="imagem">
+                    <img src="img/f2.png" width="50" class="f-icon" alt="imagem">
+                    <img src="img/f3.png" width="50" class="f-icon" alt="imagem">
+                </div>
+                <div class="col-md-4 d-flex flex-column justify-content-center align-items-center mt-2">
+                    <h2>TAP Portugal</h2>
+                    <div class="mt-4">
+                        <img src="img/time-management.png" width="25" alt="imagem">
+                        Horário
+                    </div>
+                    <p>De segunda a sexta-feira: Das 08h às 16h</p>
+                    <div class="s2">
+                        <img src="img/smartphone.png" width="25" alt="imagem">
+                        Telefone
+                    </div>
+                    <div class="s3 mb-2">
+                        <a href="tel:+">+258 869 503 801</a>
+                        <br>
+                        <a href="tel:+">+258 860 842 220</a>
+                    </div>
+                    <div class="s4">
+                        <img src="img/email.png" width="25" alt="imagem">
+                        E-mail
+                    </div>
+                    <a href="mailto:">tapmaputo@tap.pt</a>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-md-12 d-flex justify-content-center align-items-center py-4">
+                    © 2026, TAP. Todos os direitos reservados.
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="js/bootstrap.js"></script>
+    <script src="js/popper.min.js"></script>
+</body>
+</html>
